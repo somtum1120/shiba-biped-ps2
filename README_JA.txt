@@ -1,6 +1,6 @@
 ============================================================
 Shiba Biped PS2（四足柴犬ペット付き）VRChat PC アバター説明書
-Version: 1.0.1
+Version: 1.0.2
 ============================================================
 
 ■ 概要
@@ -32,7 +32,7 @@ VRChat PC 専用アバターです。
 ■ 導入・アップロード手順（PC 専用）
 1. VCC から新規 Avatars プロジェクトを作成し、
    「lilToon」と「Modular Avatar」を追加して Unity を開きます。
-2. `ShibaBipedPS2_v1.0.1.unitypackage` を Unity にドラッグ＆ドロップして
+2. `ShibaBipedPS2_v1.0.2.unitypackage` を Unity にドラッグ＆ドロップして
    すべて Import します。
 3. `Assets/ShibaBipedPS2/ShibaBipedPS2_Upload.unity` をダブルクリックして開きます。
    （ペットなしの単体で使いたい場合は、`ShibaBipedPS2_WithPet` を消して
@@ -44,14 +44,12 @@ VRChat PC 専用アバターです。
    ※ Blueprint ID は空にしてあるため、そのまま新規アップロードできます。
 
 ■ インゲーム機能（Expression Menu）
-- `Shiba Dog` メニュー（四足柴犬ペット操作）
-  - 表示 ON/OFF（デフォルト ON）
-  - ポーズ切替（お座り・伏せ・へそ天など）
-  - 抱っこ（Carry）ON/OFF
-  - サイズ変更（スケール）・なでなで反応
-
-  - 自動歩行は Idle / Walk で有効です。固定ポーズを解除して使用してください。
-  - 同梱ペット共通の左右切替は、後方追従版では無効です。
+- `Shiba Dog` メニュー（シンプルな 4 項目）
+  - `Show`：表示 ON/OFF（デフォルト ON）
+  - `Carry`：抱っこ ON/OFF
+  - `Poses`：ポーズ切替（Idle / Walk、Stand、Sit、Lie Down、Belly Up、Lie Flat）
+  - `Scale`：サイズ変更
+  ※ 頭をなでると自動でリアクションします。自動歩行は Idle / Walk で有効です。
 
 ■ スペック・注意事項
 - 対応プラットフォーム：PC 専用（Quest / Android 非対応）
@@ -68,5 +66,6 @@ VRChat PC 専用アバターです。
 - 再配布・販売はご遠慮ください。
 
 ■ 更新履歴
+- v1.0.2: Expression Menu を 4 項目（Show / Carry / Poses / Scale）に整理し、無効だった Left Side や不要な Settings メニューを削除
 - v1.0.1: ペット追従をワールド固定＋距離追従方式へ刷新（振り返っても回り込まず、移動と歩行アニメーションが同期するよう改善）
 - v1.0.0: 初回リリース
