@@ -1,6 +1,6 @@
 ============================================================
-Shiba Biped PS2（四足柴犬ペット・MA アクセサリ 5 種付き）VRChat PC アバター説明書
-Version: 1.0.6
+Shiba Biped PS2（四足柴犬ペット・MA アクセサリ 8 枠付き）VRChat PC アバター説明書
+Version: 1.1.0
 ============================================================
 
 ■ 概要
@@ -12,7 +12,7 @@ VRChat PC 専用アバターです。
 デフォルトで連れ歩きの四足柴犬ペット（Modular Avatar 対応）が
 ワールド固定・距離追従でついてきます（その場で後ろを向いても回り込まず、
 離れるとトコトコ歩いて追いかけてきます）。二足柴犬単体の Prefab と
-非破壊 Modular Avatar アクセサリ 5 種も同梱しています。
+非破壊 Modular Avatar アクセサリ 8 枠も同梱しています。
 
 ■ 動作環境・クリーンルーム注記（事前に VCC で導入してください）
 本パッケージはクリーンルーム構成です。以下の前提依存パッケージは
@@ -37,6 +37,8 @@ VRChat PC 専用アバターです。
   - CardboardBox/                 … 「ひろってください」段ボール MA Prefab・FX・メニュー
   - HeadIcons/                    … 頭上「！」「？」アイコン MA Prefab・FX・メニュー
   - MouthProps/                   … 口にくわえるセット（骨・枝・焼き芋）MA Prefab・FX・メニュー
+  - Wave2Props/                   … 第二弾 3 枠の MA Prefab・FX・メニュー
+  - CoatColor/                    … 本体とペットの毛色切替 FX・メニュー
   - Bandana/                      … 本体＋ペットお揃い唐草バンダナ MA Prefab・FX・メニュー
   - Materials/                    … lilToon マテリアル
 - Assets/ShibaCompanionPet/       … 連れ歩き四足柴犬ペット一式（MA Prefab）
@@ -44,7 +46,7 @@ VRChat PC 専用アバターです。
 ■ 導入・アップロード手順（PC 専用）
 1. VCC から新規 Avatars プロジェクトを作成し、
    「lilToon」と「Modular Avatar」を追加して Unity を開きます。
-2. `ShibaBipedPS2_v1.0.6.unitypackage` を Unity にドラッグ＆ドロップして
+2. `ShibaBipedPS2_v1.1.0.unitypackage` を Unity にドラッグ＆ドロップして
    すべて Import します。
 3. `Assets/ShibaBipedPS2/ShibaBipedPS2_Upload.unity` をダブルクリックして開きます。
    - ペットなしの単体で使いたい場合は、`ShibaBipedPS2_WithPet` を消して
@@ -54,6 +56,9 @@ VRChat PC 専用アバターです。
      不要な `*_MA` 子オブジェクトを削除してください（元 Prefab Asset は保持）。
      ※ `WithPet` の本体バンダナ（`ShibaBandana_MA`）を外す場合は、
         ペット側 `ShibaBandanaPet_MA` も一緒に外してください。
+     ※ 第二弾 3 枠（`ShibaHeadTopProps_MA` / `ShibaCautionSign_MA` /
+        `ShibaFuroshikiPack_MA`）をすべて外す場合は、空になる
+        `ShibaWave2Menu_MA` も一緒に削除してください（一部を残す場合は残す）。
      ※ ゲーム内で OFF にするだけでは SDK ランク集計から除外されません。
 4. 上部メニュー `VRChat SDK` → `Show Control Panel` を開き、
    VRChat アカウントでログインします。
@@ -62,8 +67,17 @@ VRChat PC 専用アバターです。
    ※ Blueprint ID は空にしてあるため、そのまま新規アップロードできます。
 
 ■ インゲーム機能（Expression Menu・アクセサリ・ペット仕様）
-直下項目数は BodyOnly が 5 項目、WithPet が 6 項目（上限 8 項目以内）です。
+直下項目数は BodyOnly が 7 項目、WithPet が 8 項目（上限 8 項目以内）です。
 
+- `Coat Color` で `Red Shiba`（赤柴・既定）と `Black Shiba`（黒柴）を切り替えます。
+  `WithPet` では本体とペットの毛色が連動します。
+- `Wave 2 Props`（全 3 枠、既定 OFF。毛色やバンダナと併用できます）
+  - `Head Top` で `OFF` / `Mikan`（みかん）/ `Onsen Towel`（温泉タオル）/
+    `Traffic Cone`（カラーコーン）から 1 つ選びます（計 460 tris・Head 追従）。
+  - `Caution Sign` で右手に「猛犬注意」プラカードを持ちます。裏面は「なで待ち」です
+    （68 tris・RightHand 追従）。
+  - `Furoshiki Pack` でおつかい用の唐草風呂敷包みを背負います
+    （596 tris・Chest 追従）。
 - `Sunglasses`：不透明ブラックレンズ仕様の専用フィット PS2 ウェリントン型
   ショートテンプルサングラスの ON/OFF トグル（380 tris・既定 OFF・Head 追従）
 - `Cardboard Box`：手書き風「ひろってください」入り段ボール箱の
@@ -93,30 +107,36 @@ VRChat PC 専用アバターです。
   - 頭をなでると自動でリアクション（自動歩行は Idle / Walk で有効です）
 
 ■ スペック・注意事項（Post-NDMF 実測値）
-- バージョン：v1.0.6
+- バージョン：v1.1.0
 - 対応プラットフォーム：PC 専用（Quest / Android 非対応）
 - 表情・質感：
   - 15 Viseme リップシンク対応（口内・舌・唇造形調整済み）
   - 自動瞬き（Blink / VRChat EyeLook）対応
   - 黒ずみ影除去済みテクスチャ＆柔らかい lilToon 陰影
-- モデル情報（PC・全 5 アイテム初期装着時 / Post-NDMF 実測）：
-  - 単体（BodyOnly）      ：8,752 tris（素体 6,662 + アクセサリ計 2,090）
-                            / Material Slots 12 / Skinned Meshes 2 / Mesh Renderers 7
-                            / PhysBone 4 / Synced Parameters 51/256 bits / Menu 直下 5/8
-  - ペット付き（WithPet） ：24,264 tris
-                            / Material Slots 14 / Skinned Meshes 4 / Mesh Renderers 7
-                            / PhysBone 8 / Synced Parameters 74/256 bits / Menu 直下 6/8
-  - アクセサリ内訳（すべて既定 OFF）：
-    - サングラス（Head 追従）          ：380 tris
-    - 「ひろってください」段ボール（Hips）：80 tris
-    - 頭上「！」「？」アイコン（Head）  ：計 208 tris
-    - 口にくわえるセット（Head）        ：計 910 tris
-    - お揃い唐草バンダナ（本体／ペット）：各 512 tris（Chest 追従）
-  - パフォーマンスランク目安：BodyOnly（Material Slots 12）も
-    WithPet（Material Slots 14 / Mesh Renderers 7）も、Material Slots 構成により
-    最低 PC Medium 相当です（不要なアクセサリは上記手順で削除して軽量化可能。
-    ゲーム内 OFF のみでは SDK ランク集計から除外されません）。
-    最終ランクは VRChat SDK Builder の実測値に準拠します。
+- モデル情報（PC・全 8 枠初期装着時 / Post-NDMF 実測）：
+  - BodyOnly（単体） 9,876 tris / Material Slots 17 / Skinned Meshes 2 / Mesh Renderers 12 / PhysBone 4 / Synced Parameters 69/256 bits / Menu 直下 7/8
+  - WithPet（ペット付き） 25,388 tris / Material Slots 19 / Skinned Meshes 4 / Mesh Renderers 12 / PhysBone 8 / Synced Parameters 92/256 bits / Menu 直下 8/8
+  - アクセサリ内訳（全 8 枠・すべて既定 OFF）：
+    - 頭乗せ 3 種（みかん 184 / 温泉タオル 216 / カラーコーン 60）：計 460 tris（Head 追従）
+    - 猛犬注意プラカード（裏面「なで待ち」）                     ：68 tris（RightHand 追従）
+    - おつかい唐草風呂敷包み                                       ：596 tris（Chest 追従）
+    - サングラス（Head 追従）                                      ：380 tris
+    - 「ひろってください」段ボール（Hips 追従）                    ：80 tris
+    - 頭上「！」「？」アイコン（Head 追従）                        ：計 208 tris
+    - 口にくわえるセット（Head 追従）                              ：計 910 tris
+    - お揃い唐草バンダナ（本体／ペット）                           ：各 512 tris（Chest 追従）
+  - パフォーマンスランク目安・軽量化手順：
+    - 両構成とも Material Slots が PC Medium の上限 16 を超えるため、
+      PC Poor 相当です。第二弾の 3 枠はアトラス 1 枚を共有しますが、
+      頭乗せ 3 種を含む 5 メッシュで 5 スロットを使います。
+    - Medium を目指す場合は、上記の複製・Unpack 手順で
+      `ShibaHeadTopProps_MA`、`ShibaCautionSign_MA`、`ShibaFuroshikiPack_MA` と
+      空になる `ShibaWave2Menu_MA` を削除します。計算上は BodyOnly が 12、
+      WithPet が 14 スロットになります。一部を残す場合は `ShibaWave2Menu_MA` も
+      残してください。
+    - Good を目指す場合は BodyOnly でさらに `ShibaMouthProps_MA`（5 スロット）を
+      外すと、計算上は 7 スロットになります。ゲーム内の OFF も集計対象です。
+      軽量化後の総合ランクは VRChat SDK Builder で確認してください。
 - 全高：約 0.70m（小型二足 Humanoid）
 - 前足は丸い犬の手のため指ボーンはありません（ハンドサインの指曲げ非対応）。
 - 喜怒哀楽などの汎用表情シェイプキーは未搭載のシンプル構成です
@@ -128,6 +148,12 @@ VRChat PC 専用アバターです。
 - 再配布・販売はご遠慮ください。
 
 ■ 更新履歴
+- v1.1.0: 本体とペットの赤柴・黒柴連動切替と Wave 2 Props の 3 枠を追加
+          - Red Shiba（赤柴・既定）/ Black Shiba（黒柴）の毛色切替を追加
+            （WithPet で本体・ペット連動）
+          - 頭乗せ 3 種（みかん・温泉タオル・カラーコーン、計 460 tris・Head 追従）を追加
+          - 右手「猛犬注意／なで待ち」プラカード（68 tris・RightHand 追従）を追加
+          - おつかい唐草風呂敷包み（596 tris・Chest 追従）を追加
 - v1.0.6: 非破壊 MA アクセサリを一挙拡充・統合
           - サングラスのレンズを不透明ブラック lilToon 仕様へ改善（旧透過ステート完全除去）
           - 「ひろってください」段ボール（80 tris・Hips 追従）を追加し、

@@ -1,11 +1,11 @@
-# Shiba Biped PS2（四足柴犬ペット・MA アクセサリ 5 種付き）— v1.0.6
+# Shiba Biped PS2（四足柴犬ペット・MA アクセサリ 8 枠付き）— v1.1.0
 
 ![Shiba Biped PS2 プレビュー（二足柴犬＋四足ペット）](docs/images/shiba_angle.png)
 
 PS2 時代のローポリゲーム風・小型二足歩行柴犬（全高 約 0.70m）の **VRChat PC 専用アバター** です。  
 **15 Viseme リップシンク**・**自動瞬き（Blink / VRChat EyeLook）**・黒ずみ影を除去した柔らかい lilToon 陰影に対応しています。  
-デフォルトで連れ歩きの四足柴犬ペット（Modular Avatar 対応）が **ワールド固定・距離追従** でついてきます（その場で後ろを向いても回り込まず、離れるとトコトコ歩いて追いかけてきます）。二足柴犬単体の Prefab（`ShibaBipedPS2_BodyOnly`）および非破壊 Modular Avatar アクセサリ 5 種も同梱しています。  
-**v1.0.6** では、不透明ブラックレンズへ改良したサングラスに加え、「ひろってください」段ボール・頭上「！」「？」アイコン・口にくわえるセット（骨／長めの枝／焼き芋）・お揃い唐草バンダナ（本体＋四足ペット、4 柄切替・PhysBone 揺れ）の全 5 種非破壊 MA アクセサリを初期装着・統合しました。
+デフォルトで連れ歩きの四足柴犬ペット（Modular Avatar 対応）が **ワールド固定・距離追従** でついてきます（その場で後ろを向いても回り込まず、離れるとトコトコ歩いて追いかけてきます）。二足柴犬単体の Prefab（`ShibaBipedPS2_BodyOnly`）および非破壊 Modular Avatar アクセサリ 8 枠も同梱しています。  
+**v1.1.0** では、二足柴犬本体と四足ペットが連動する **赤柴／黒柴の毛色切替（`Coat Color`）** に加え、第二弾アクセサリ 3 枠（頭乗せ 3 種・右手「猛犬注意／なで待ち」プラカード・おつかい唐草風呂敷包み）を追加・統合しました。
 
 ## 外観プレビュー
 
@@ -17,9 +17,41 @@ PS2 時代のローポリゲーム風・小型二足歩行柴犬（全高 約 0.
 | :---: | :---: |
 | ![顔アップ・通常](docs/images/shiba_face.png) | ![顔アップ・サングラス ON](docs/images/shiba_sunglasses_face.png) |
 
-> ※ 上記外観プレビュー画像は `v1.0.5` 時点のものです（`v1.0.6` の改良版サングラスおよび新規追加 4 種のプレビューは下のギャラリーを参照してください）。
+> ※ 上記外観プレビュー画像は `v1.0.5` 時点のものです（`v1.1.0` および `v1.0.6` の追加機能・アクセサリのプレビューは下の各ギャラリーを参照してください）。
 
-## v1.0.6 新アクセサリギャラリー（Unity Play Mode 実撮影）
+## v1.1.0 新機能ギャラリー（毛色切替・第二弾 3 枠）
+
+`v1.1.0` で追加した **赤柴／黒柴の毛色切替** と **Wave 2 Props（第二弾 3 枠）** のプレビューです。`Wave 2 Props` はすべて既定 OFF で、毛色切替やバンダナと併用できます。
+
+### 1. 毛色切替（`Coat Color`：赤柴／黒柴・本体＋四足ペット連動）
+`Red Shiba`（既定）と `Black Shiba` を切り替えられます。`WithPet` では二足柴犬本体と四足ペットの毛色が連動します（麻呂眉を裏白に合わせて柔らかく調整済み）。
+
+| 二足柴犬本体（赤柴／黒柴） | 四足ペット（赤柴／黒柴） |
+| :---: | :---: |
+| ![v1.1.0 二足柴犬本体 赤柴・黒柴比較](docs/images/v110_coat_color_biped.png) | ![v1.1.0 四足ペット 赤柴・黒柴比較](docs/images/v110_coat_color_pet.png) |
+
+### 2. 第二弾 3 枠コンボ（頭乗せみかん・猛犬注意プラカード・おつかい唐草風呂敷包み）
+1 枚の共有テクスチャアトラスで 3 枠をまとめた構成です。プラカード表面は「猛犬注意」、裏面は「なで待ち」です。
+
+![v1.1.0 第二弾 3 枠コンボ 4 方向プレビュー](docs/images/v110_wave2_combo.png)
+
+### 3. 頭乗せバリエーション（温泉タオル・カラーコーン）
+`Head Top` は `OFF` / `Mikan`（みかん）/ `Onsen Towel`（温泉タオル）/ `Traffic Cone`（カラーコーン）の排他切替です。
+
+| 温泉タオル（`Onsen Towel`・`216 tris`） | カラーコーン（`Traffic Cone`・`60 tris`） |
+| :---: | :---: |
+| ![v1.1.0 頭乗せ温泉タオル 4 方向](docs/images/v110_wave2_onsen_towel.png) | ![v1.1.0 頭乗せカラーコーン 4 方向](docs/images/v110_wave2_traffic_cone.png) |
+
+### 4. Unity 実機プレビュー（黒柴＋第二弾 3 枠＋唐草バンダナ）
+Windows Unity 上での `v1.1.0` ビルド実機スクリーンショットです（正面・背面）。
+
+| 正面（みかん＋猛犬注意プラカード＋バンダナ） | 背面（なで待ち＋唐草風呂敷包み） |
+| :---: | :---: |
+| ![v1.1.0 Unity 実機 正面](docs/images/v110_unity_mikan_sign.png) | ![v1.1.0 Unity 実機 背面](docs/images/v110_unity_furoshiki_pack.png) |
+
+> ※ Unity 実機スクリーンショットは `v1.1.0` 検証ビルド時の撮影です（毛色切替レンダリング画像は麻呂眉調整後の最新版です）。
+
+## v1.0.6 アクセサリギャラリー（Unity Play Mode 実撮影）
 
 `v1.0.6` で統合した非破壊 Modular Avatar アクセサリ全 5 種の実機撮影シート（NDMF＋lilToon ビルド後・Unity Play Mode）です。各アクセサリはすべて既定 OFF で、Expression Menu から切り替えられます。
 
@@ -52,8 +84,8 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 最新の配布パッケージは [**Releases**](https://github.com/somtum1120/shiba-biped-ps2/releases/latest) からダウンロードしてください。
 
-- **`ShibaBipedPS2_v1.0.6.zip`** — `.unitypackage` ＋ 日本語説明書（`README_JA.txt`）のセット（おすすめ）
-- **`ShibaBipedPS2_v1.0.6.unitypackage`** — Unity に直接ドラッグ＆ドロップしたい方向け
+- **`ShibaBipedPS2_v1.1.0.zip`** — `.unitypackage` ＋ 日本語説明書（`README_JA.txt`）のセット（おすすめ）
+- **`ShibaBipedPS2_v1.1.0.unitypackage`** — Unity に直接ドラッグ＆ドロップしたい方向け
 
 ## 動作環境（事前に VCC で導入してください）
 
@@ -69,18 +101,23 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 ## 導入・アップロード手順（PC 専用）
 
 1. VCC から新規 Avatars プロジェクトを作成し、**lilToon** と **Modular Avatar** を追加して Unity を開きます。
-2. ダウンロードした `ShibaBipedPS2_v1.0.6.unitypackage` を Unity にドラッグ＆ドロップしてすべて Import します。
+2. ダウンロードした `ShibaBipedPS2_v1.1.0.unitypackage` を Unity にドラッグ＆ドロップしてすべて Import します。
 3. `Assets/ShibaBipedPS2/ShibaBipedPS2_Upload.unity` をダブルクリックして開きます。
    - 単体で使いたい場合は、`ShibaBipedPS2_WithPet` を消して `ShibaBipedPS2_BodyOnly.prefab` をシーンに配置してください。
    - 不要なアクセサリを外して軽量化する場合は、**アップロード用シーンを複製し、対象アバターの Prefab インスタンスを `Unpack Completely` してから**不要な `*_MA` 子オブジェクトを削除してください（元の Prefab Asset は保持してください）。
      - `WithPet` の本体バンダナ（`ShibaBandana_MA`）を外す場合は、パラメータ定義・Expression Menu を共有しているペット側 **`ShibaBandanaPet_MA`** も一緒に外してください。
+     - 第二弾 3 枠（`ShibaHeadTopProps_MA` / `ShibaCautionSign_MA` / `ShibaFuroshikiPack_MA`）をすべて外す場合は、空になる **`ShibaWave2Menu_MA`** も一緒に削除してください（一部を残す場合は残してください）。
      - ゲーム内で OFF にするだけでは VRChat SDK のパフォーマンスランク集計からは除外されません。
 4. 上部メニュー `VRChat SDK` → `Show Control Panel` を開き、VRChat アカウントでログインします。
 5. Builder タブでアバター名・サムネイルを設定し、**Build & Publish** でアップロードします（Blueprint ID は空にしてあります）。
 
-## 主な特徴（v1.0.6）
+## 主な特徴（v1.1.0）
 
-- **非破壊 Modular Avatar アクセサリ 5 種（全種既定 OFF・`BodyOnly` / `WithPet` 両方に初期装着）**:
+- **赤柴／黒柴の毛色切替（`Coat Color`・本体＋四足ペット連動）**: `Red Shiba`（赤柴・既定）と `Black Shiba`（黒柴）を同期切替できます（`8 bits`）。`WithPet` では本体と四足ペットの毛色が連動します。
+- **非破壊 Modular Avatar アクセサリ 8 枠（全種既定 OFF・`BodyOnly` / `WithPet` 両方に初期装着）**:
+  - **頭乗せ 3 種（`ShibaHeadTopProps_MA.prefab`）**: みかん（`184 tris`）・温泉タオル（`216 tris`）・カラーコーン（`60 tris`）の排他切替（計 `460 tris`・`Head` ボーン追従）。
+  - **猛犬注意プラカード（`ShibaCautionSign_MA.prefab`）**: 右手に持つ両面プラカード（表面「猛犬注意」／裏面「なで待ち」・`68 tris`・`RightHand` ボーン追従）。
+  - **おつかい唐草風呂敷包み（`ShibaFuroshikiPack_MA.prefab`）**: 背負うタイプの唐草模様風呂敷包み（`596 tris`・`Chest` ボーン追従）。第二弾 3 枠は共有アトラス 1 枚を使用します。
   - **専用フィット PS2 ウェリントン型サングラス（`ShibaSunglasses_MA.prefab`）**: 不透明ブラックレンズ lilToon 仕様のショートテンプルサングラス（`380 tris`・`Head` ボーン追従）。
   - **「ひろってください」段ボール（`ShibaCardboardBox_MA.prefab`）**: 手書き風「ひろってください」入りクラフト段ボール箱（`80 tris`・`Hips` ボーン追従・深いしゃがみでも床貫通しにくい底面高）。
   - **頭上「！」「？」アイコン（`ShibaHeadIcons_MA.prefab`）**: PS2 ローポリ風の頭上リアクションアイコン（計 `208 tris`・`Head` ボーン追従・`!` / `?` 排他切替・左右 `±29°` スイング＋上下揺れアニメーション）。
@@ -99,8 +136,13 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 ## インゲーム機能（Expression Menu）
 
-直下項目数は `BodyOnly` が **5 項目**、`WithPet` が **6 項目**（いずれも VRChat 上限 8 項目以内）です。
+直下項目数は `BodyOnly` が **7 項目**、`WithPet` が **8 項目**（いずれも VRChat 上限 8 項目以内）です。
 
+- **`Coat Color`** サブメニュー（`Red Shiba` 赤柴・既定 / `Black Shiba` 黒柴・`WithPet` では本体とペットが連動）
+- **`Wave 2 Props`** サブメニュー（全 3 枠・既定 OFF・毛色やバンダナと併用可能）
+  - **`Head Top`**: `OFF` / `Mikan`（みかん）/ `Onsen Towel`（温泉タオル）/ `Traffic Cone`（カラーコーン）
+  - **`Caution Sign`**: 右手プラカード ON/OFF（表面「猛犬注意」／裏面「なで待ち」）
+  - **`Furoshiki Pack`**: おつかい唐草風呂敷包み ON/OFF
 - **`Sunglasses`**: 不透明ブラックレンズ PS2 サングラスの ON/OFF トグル（既定 OFF）
 - **`Cardboard Box`**: 「ひろってください」段ボールの ON/OFF トグル（既定 OFF）
 - **`Head Icon`** サブメニュー（排他切替・既定 OFF）
@@ -119,30 +161,41 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 ## スペック・注意事項（Post-NDMF 実測値）
 
-- **バージョン**: `v1.0.6`
+- **バージョン**: `v1.1.0`
 - **対応プラットフォーム**: PC 専用（Quest / Android 非対応）
 - **全高**: 約 0.70m（小型二足 Humanoid）
 
 | 項目 | 単体（`ShibaBipedPS2_BodyOnly`） | ペット付き全部入り（`ShibaBipedPS2_WithPet`） |
 | :--- | :---: | :---: |
-| **ポリゴン数（Triangles）** | `8,752 tris`（素体 `6,662` + アクセサリ計 `2,090`） | `24,264 tris` |
-| **Material Slots** | `12` | `14` |
+| **ポリゴン数（Triangles）** | `9,876 tris` | `25,388 tris` |
+| **Material Slots** | `17` | `19` |
 | **Skinned Meshes** | `2` | `4` |
-| **Mesh Renderers** | `7` | `7` |
+| **Mesh Renderers** | `12` | `12` |
 | **PhysBone** | `4` | `8` |
-| **Synced Parameters** | `51 / 256 bits` | `74 / 256 bits` |
-| **Expression Menu 直下** | `5 / 8` | `6 / 8` |
-| **PC パフォーマンスランク目安** | 最低 PC Medium 相当 | 最低 PC Medium 相当 |
+| **Synced Parameters** | `69 / 256 bits` | `92 / 256 bits` |
+| **Expression Menu 直下** | `7 / 8` | `8 / 8` |
+| **PC パフォーマンスランク目安** | PC Poor 相当 | PC Poor 相当 |
 
-| アクセサリ（すべて既定 OFF） | Prefab | ポリゴン数 | 追従先ボーン |
+| アクセサリ（全 8 枠・すべて既定 OFF） | Prefab | ポリゴン数 | 追従先ボーン |
 | :--- | :--- | :---: | :---: |
+| 頭乗せ 3 種（みかん／温泉タオル／カラーコーン） | `ShibaHeadTopProps_MA.prefab` | 計 `460 tris`（`184` / `216` / `60`） | `Head` |
+| 猛犬注意プラカード（裏面「なで待ち」） | `ShibaCautionSign_MA.prefab` | `68 tris` | `RightHand` |
+| おつかい唐草風呂敷包み | `ShibaFuroshikiPack_MA.prefab` | `596 tris` | `Chest` |
 | サングラス（不透明ブラックレンズ） | `ShibaSunglasses_MA.prefab` | `380 tris` | `Head` |
 | 「ひろってください」段ボール | `ShibaCardboardBox_MA.prefab` | `80 tris` | `Hips` |
 | 頭上「！」「？」アイコン | `ShibaHeadIcons_MA.prefab` | 計 `208 tris` | `Head` |
 | 口にくわえるセット（骨・枝・焼き芋） | `ShibaMouthProps_MA.prefab` | 計 `910 tris` | `Head` |
 | お揃い唐草バンダナ（本体／ペット） | `ShibaBandana_MA.prefab` / `ShibaBandanaPet_MA.prefab` | 各 `512 tris` | `Chest`（本体／ペット） |
 
-- **`BodyOnly`（Material Slots `12`）も `WithPet`（Material Slots `14`・Mesh Renderers `7`）も、Material Slots 構成により最低 PC Medium 相当** です（不要なアクセサリは上記手順で削除して軽量化できます。ゲーム内 OFF のみでは SDK ランク集計から除外されません）。最終的なランクは VRChat SDK Builder の実測値に準拠します。
+### パフォーマンスランク・軽量化手順
+
+- 両構成とも **Material Slots** が PC Medium の上限 `16` を超えるため、初期装着状態では **PC Poor 相当** です。第二弾 3 枠はアトラス 1 枚を共有しますが、頭乗せ 3 種を含む 5 メッシュで `5` スロットを使用します。
+- **Medium を目指す場合**: 上記の複製・`Unpack Completely` 手順で、`ShibaHeadTopProps_MA`、`ShibaCautionSign_MA`、`ShibaFuroshikiPack_MA` と空になる `ShibaWave2Menu_MA` を削除します。計算上は `BodyOnly` が `12`、`WithPet` が `14` スロットになります（一部を残す場合は `ShibaWave2Menu_MA` も残してください）。
+- **Good を目指す場合**: `BodyOnly` でさらに `ShibaMouthProps_MA`（`5` スロット）を外すと、計算上は `7` スロットになります。
+- ゲーム内の OFF も SDK のパフォーマンスランク集計対象です。軽量化後の総合ランクは VRChat SDK Builder の実測値で確認してください。
+
+### その他仕様
+
 - 前足は丸い犬の手のため指ボーンはありません（ハンドサインの指曲げ非対応）。
 - 15 Viseme リップシンクおよび自動瞬き（Blink）に対応しています（喜怒哀楽などの汎用表情シェイプキーは未搭載のシンプル構成です）。
 - 耳・巻き尾・バンダナ前垂れに PhysBone が入っています。
@@ -154,6 +207,12 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 ## 更新履歴
 
+- **v1.1.0**: 本体とペットの赤柴・黒柴連動切替（`Coat Color`）と `Wave 2 Props`（第二弾 3 枠）を追加
+  - `Red Shiba`（赤柴・既定）/ `Black Shiba`（黒柴）の毛色切替を追加（`WithPet` で本体・ペット連動、麻呂眉を裏白に合わせて調整）
+  - 頭乗せ 3 種（みかん・温泉タオル・カラーコーン、計 `460 tris`・`Head` 追従）を追加
+  - 右手「猛犬注意／なで待ち」プラカード（`68 tris`・`RightHand` 追従）を追加
+  - おつかい唐草風呂敷包み（`596 tris`・`Chest` 追従）を追加
+  - ギャラリー画像と Post-NDMF 実測値・軽量化手順を更新
 - **v1.0.6**: 非破壊 MA アクセサリを一挙拡充・統合（全 5 種を `BodyOnly` / `WithPet` 両 Prefab へ初期装着・既定 OFF）
   - サングラスのレンズを不透明ブラック lilToon 仕様へ改善（旧透過ステート完全除去）
   - 「ひろってください」段ボール（`80 tris`・`Hips` 追従）を追加し、深いしゃがみでの床貫通防止・側面フラップ角度を調整
