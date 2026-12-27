@@ -1,4 +1,4 @@
-# Shiba Biped PS2（四足柴犬ペット・MA アクセサリ 8 枠付き）— v1.1.1
+# Shiba Biped PS2（四足柴犬ペット・MA アクセサリ 8 枠付き）— v1.1.2
 
 ![Shiba Biped PS2 プレビュー（二足柴犬＋四足ペット）](docs/images/shiba_angle.png)
 
@@ -8,7 +8,40 @@ PS2 時代のローポリゲーム風・小型二足歩行柴犬（全高 約 0.
 **v1.1.0** では、二足柴犬本体と四足ペットが連動する **赤柴／黒柴の毛色切替（`Coat Color`）** に加え、第二弾アクセサリ 3 枠（頭乗せ 3 種・右手「猛犬注意／なで待ち」プラカード・おつかい唐草風呂敷包み）を追加・統合しました。  
 **v1.1.1** では、茶柴・黒柴の口周り黒ずみ・黒柴の目の白リング・耳先／巻き尾の白抜け・胸肩の細線・四足ペット（黒柴）鼻上の茶色残りを解消しました。
 
-> **※ 更新時の注意（本体 UV 非互換）**: `v1.1.1` で本体の UV 配置を変更したため、旧版・改変済みの本体テクスチャは非互換です。更新時は同一ビルドの `ShibaBipedPS2.fbx`・`ShibaBiped_Albedo.png`（赤柴）・`ShibaBiped_Albedo_Kuroshiba.png`（黒柴）の 3 点を揃え、旧版と混ぜないでください（四足ペットは従来版をそのまま利用できます）。
+## かんたん導入ガイド（まずはここから）
+
+### ダウンロード
+
+**右上の緑ボタン `<> Code` → `Download ZIP` は押さないでください**（画像と説明書しか入っていません）。
+
+[Releases（最新版）](https://github.com/somtum1120/shiba-biped-ps2/releases/latest) の **Assets** を開き、次のどちらかをダウンロードしてください。
+
+- **`ShibaBipedPS2_v1.1.2.zip`（おすすめ）** を展開すると、日本語説明書と Unity 用の `.unitypackage` が入っています。
+- `ShibaBipedPS2_v1.1.2.unitypackage` を直接ダウンロードした場合は、展開不要です。
+
+### ⚠️ 昔の柴犬が入っているプロジェクトをお使いの方へ（重要）
+
+`v1.1.0` 以前の柴犬に上書きすると、Unity の内部識別子（GUID）の違いで **小物類（MA アクセサリ）の参照が壊れる** ことがあります。
+
+- **最もおすすめの方法は、VRChat Creator Companion（VCC）で新規 Avatars プロジェクトを作ることです。** 元のプロジェクトも残せます。
+- 既存のプロジェクトを使う場合は、改変データを含めてバックアップし、**インポート前に Unity の Project ウィンドウで `Assets/ShibaBipedPS2` フォルダを丸ごと削除**してください。`v1.1.0` 以前の本体テクスチャも混ぜないでください。
+- `v1.1.1` 以降は GUID を固定しています。`v1.1.1` から `v1.1.2` への更新では、この削除は不要です。
+
+### 3 ステップ導入手順
+
+1. **VCC にリポジトリ（パッケージの配布元）を 2 つ登録します。** 各公式ページの「VCC に追加（Add to VCC）」ボタンを押し、VCC で追加を確定します。VCC が開かない場合は、VCC の `Settings` → `Packages` → `Add Repository` に右側の URL を 1 つずつ貼り付けます。
+   - [lilToon 公式ページ（VCC に追加ボタンあり）](https://lilxyzw.github.io/lilToon/) — 手動追加用 URL: `https://lilxyzw.github.io/vpm-repos/vpm.json`
+   - [Modular Avatar 公式ページ（VCC に追加ボタンあり）](https://modular-avatar.nadena.dev/ja) — 手動追加用 URL: `https://vpm.nadena.dev/vpm.json`
+2. **プロジェクトに 3 つのパッケージを入れます。** VCC で新規 Avatars プロジェクト（`Unity 2022.3.22f1`）を作ります。新規・既存ともに、`Manage Project` で **VRChat SDK - Avatars**・**lilToon**・**Modular Avatar（1.18.0 以上必須）** を確認します。未導入のものは `＋` で追加し、既存プロジェクトでは導入済みのものも `Update` で最新版にします。
+3. **Unity で取り込んでアップロードします。** VCC から Unity を開き、`ShibaBipedPS2_v1.1.2.unitypackage` を Project ウィンドウにドラッグ＆ドロップします。すべてにチェックを入れて `Import` を押し、`Assets/ShibaBipedPS2/ShibaBipedPS2_Upload.unity` をダブルクリックします。上部の `VRChat SDK` → `Show Control Panel` からログインし、`Builder` で名前とサムネイルを設定して **Build & Publish** を押します。
+
+### うまく入らない・小物が出ないときのチェックリスト（FAQ）
+
+- **小物が見えない／入っていない気がする** — 全 8 枠とも装着済みで **既定 OFF** です。Unity のシーンでも最初は非表示が正常です。VRChat 内の Expression Menu で、まず `Sunglasses` を ON にしてみてください。頭乗せ・プラカード・風呂敷は `Wave 2 Props` にあります。
+- **小物だけ Missing／エラーが出る／メニューに出ない** — VCC で Modular Avatar が導入済みか、1.18.0 以上かを確認し、必要なら追加・更新します。v1.1.0 以前に上書きした場合は、新規プロジェクトでやり直すか、バックアップ後に `Assets/ShibaBipedPS2` を丸ごと削除して再インポートしてください。
+- **アバターがピンク色になる** — VCC で対象プロジェクトに lilToon を追加し、Unity を再起動してください。
+- **`.zip` を Unity に入れても取り込めない** — `.zip` を展開し、中の `.unitypackage` をドラッグ＆ドロップしてください。
+- **Quest / Android でアップロードできない** — このアバターは PC 専用です。
 
 ## 外観プレビュー
 
@@ -87,13 +120,6 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 ![v1.0.6 頭上「！」「？」アイコン（スイング・浮遊モーション）](docs/images/v106_head_icons.png)
 
-## ダウンロード
-
-最新の配布パッケージは [**Releases**](https://github.com/somtum1120/shiba-biped-ps2/releases/latest) からダウンロードしてください。
-
-- **`ShibaBipedPS2_v1.1.1.zip`** — `.unitypackage` ＋ 日本語説明書（`README_JA.txt`）のセット（おすすめ）
-- **`ShibaBipedPS2_v1.1.1.unitypackage`** — Unity に直接ドラッグ＆ドロップしたい方向け
-
 ## 動作環境（事前に VCC で導入してください）
 
 本配布パッケージは **クリーンルーム構成** です。以下の前提依存パッケージは同梱していないため、事前に **VRChat Creator Companion (VCC)** から各自導入してください。
@@ -102,14 +128,14 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 - **VRChat Creator Companion (VCC)** Avatars プロジェクト
   1. **VRChat SDK - Avatars**（SDK3）
   2. **lilToon**（シェーダー）
-  3. **Modular Avatar**（**必須**）
+  3. **Modular Avatar 1.18.0 以上**（必須）
      - `v1.0.6` より、`ShibaBipedPS2_BodyOnly` / `ShibaBipedPS2_WithPet` の**両方**に非破壊 MA アクセサリが初期装着されているため、単体利用時も含めて **Modular Avatar の導入が必須** です。
 
 ## 導入・アップロード手順（PC 専用）
 
-1. VCC から新規 Avatars プロジェクトを作成し、**lilToon** と **Modular Avatar** を追加して Unity を開きます。
-2. ダウンロードした `ShibaBipedPS2_v1.1.1.unitypackage` を Unity にドラッグ＆ドロップしてすべて Import します。
-   - **更新時の注意（本体 UV 非互換）**: `v1.1.1` で本体の UV 配置を変更したため、旧版の本体テクスチャ（赤柴・黒柴・改変済み）は非互換です。更新時は同一ビルドの次の **3 点**を揃え、旧版と混ぜないでください。
+1. [ダウンロード](#ダウンロード)から[3 ステップ導入手順](#3-ステップ導入手順)の手順 2 まで進め、Unity を開きます。
+2. `v1.1.0` 以前のフォルダが残っていないことを確認し、`ShibaBipedPS2_v1.1.2.unitypackage` をすべて Import します。
+   - **更新時の注意（本体 UV 非互換）**: `v1.1.1` で本体の UV 配置を変更したため、`v1.1.0` 以前の本体テクスチャ（赤柴・黒柴・改変済み）は非互換です。更新時は同一ビルドの次の **3 点**を揃え、旧版と混ぜないでください。
      - `ShibaBipedPS2.fbx`（本体）
      - `ShibaBiped_Albedo.png`（赤柴）
      - `ShibaBiped_Albedo_Kuroshiba.png`（黒柴）
@@ -123,7 +149,7 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 4. 上部メニュー `VRChat SDK` → `Show Control Panel` を開き、VRChat アカウントでログインします。
 5. Builder タブでアバター名・サムネイルを設定し、**Build & Publish** でアップロードします（Blueprint ID は空にしてあります）。
 
-## 主な特徴（v1.1.1）
+## 主な特徴（v1.1.2）
 
 - **赤柴／黒柴の毛色切替（`Coat Color`・本体＋四足ペット連動）**: `Red Shiba`（赤柴・既定）と `Black Shiba`（黒柴）を同期切替できます（`8 bits`）。`WithPet` では本体と四足ペットの毛色が連動します（`v1.1.1` で口周り・目元・耳先・巻き尾・胸肩細線・ペット鼻上の色味を補正済み）。
 - **非破壊 Modular Avatar アクセサリ 8 枠（全種既定 OFF・`BodyOnly` / `WithPet` 両方に初期装着）**:
@@ -173,7 +199,7 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 ## スペック・注意事項（Post-NDMF 実測値）
 
-- **バージョン**: `v1.1.1`
+- **バージョン**: `v1.1.2`
 - **対応プラットフォーム**: PC 専用（Quest / Android 非対応）
 - **全高**: 約 0.70m（小型二足 Humanoid）
 
@@ -214,12 +240,13 @@ PS2 ローポリ風のリアクションアイコンです。周期 `2.4s` の�
 
 ## 利用規約
 
-- **本体 UV 非互換の注意**: `v1.1.1` で本体の UV 配置を変更したため、旧版の本体テクスチャ（赤柴・黒柴・改変済み）は非互換です。色を改変する場合は、新しい本体テクスチャを元にしてください。
+- **本体 UV 非互換の注意**: `v1.1.1` で本体の UV 配置を変更したため、`v1.1.0` 以前の本体テクスチャ（赤柴・黒柴・改変済み）は非互換です。色を改変する場合は、新しい本体テクスチャを元にしてください。
 - 個人利用・改変（帽子や小物の追加、表情追加、色変え等）OK です。
 - 再配布・販売はご遠慮ください。
 
 ## 更新履歴
 
+- **v1.1.2**: 導入ガイドと FAQ を刷新し、Modular Avatar 1.18.0 以上が必須であることと、v1.1.0 以前のフォルダを削除する手順を明記しました。GUID は v1.1.1 以降固定で、3D モデルとテクスチャは v1.1.1 と同一です。
 - **v1.1.1**: 茶柴・黒柴の色味違和感および UV 境界を補正（本体 UV 配置変更に伴う非互換あり）
   - 茶柴・黒柴の口周りの黒ずみ（口角の焼き込み影）を裏白になじませるよう補正（鼻・人中・口の合わせ目は維持）
   - 黒柴の目の白リング、耳先・巻き尾の白抜けを補正
