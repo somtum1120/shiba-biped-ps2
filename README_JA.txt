@@ -40,14 +40,14 @@ v1.1.0 以前の柴犬に上書きすると、Unity の内部識別子（GUID）
 ■ 3 ステップ導入手順
 
 1. VCC にリポジトリ（パッケージの配布元）を 2 つ登録します。
-   下のリンクを順に開き、VCC で追加を確定してください。
-   リンクが開かない場合は、VCC の Settings → Packages → Add Repository に https で始まる URL を 1 つずつ貼り付けます。
-   - lilToon を VCC に追加
-   vcc://vpm/addRepo?url=https://lilxyzw.github.io/vpm-repos/vpm.json
-   https://lilxyzw.github.io/vpm-repos/vpm.json
-   - Modular Avatar を VCC に追加
-   vcc://vpm/addRepo?url=https://vpm.nadena.dev/vpm.json
-   https://vpm.nadena.dev/vpm.json
+   各公式ページの「VCC に追加（Add to VCC）」ボタンを押し、VCC で追加を確定します。
+   VCC が開かない場合は、VCC の Settings → Packages → Add Repository に手動追加用 URL を 1 つずつ貼り付けます。
+   - lilToon 公式ページ（VCC に追加ボタンあり）
+     https://lilxyzw.github.io/lilToon/
+     手動追加用 URL: https://lilxyzw.github.io/vpm-repos/vpm.json
+   - Modular Avatar 公式ページ（VCC に追加ボタンあり）
+     https://modular-avatar.nadena.dev/ja
+     手動追加用 URL: https://vpm.nadena.dev/vpm.json
 2. プロジェクトに 3 つのパッケージを入れます。
    VCC で新規 Avatars プロジェクト（Unity 2022.3.22f1）を作ります。
    新規・既存ともに、Manage Project で VRChat SDK - Avatars・lilToon・Modular Avatar（1.18.0 以上必須）を確認します。

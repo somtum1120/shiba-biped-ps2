@@ -29,9 +29,9 @@ PS2 時代のローポリゲーム風・小型二足歩行柴犬（全高 約 0.
 
 ### 3 ステップ導入手順
 
-1. **VCC にリポジトリ（パッケージの配布元）を 2 つ登録します。** 下のリンクを順に開き、VCC で追加を確定してください。リンクが開かない場合は、VCC の `Settings` → `Packages` → `Add Repository` に右側の URL を 1 つずつ貼り付けます。
-   - [lilToon を VCC に追加](vcc://vpm/addRepo?url=https://lilxyzw.github.io/vpm-repos/vpm.json) — `https://lilxyzw.github.io/vpm-repos/vpm.json`
-   - [Modular Avatar を VCC に追加](vcc://vpm/addRepo?url=https://vpm.nadena.dev/vpm.json) — `https://vpm.nadena.dev/vpm.json`
+1. **VCC にリポジトリ（パッケージの配布元）を 2 つ登録します。** 各公式ページの「VCC に追加（Add to VCC）」ボタンを押し、VCC で追加を確定します。VCC が開かない場合は、VCC の `Settings` → `Packages` → `Add Repository` に右側の URL を 1 つずつ貼り付けます。
+   - [lilToon 公式ページ（VCC に追加ボタンあり）](https://lilxyzw.github.io/lilToon/) — 手動追加用 URL: `https://lilxyzw.github.io/vpm-repos/vpm.json`
+   - [Modular Avatar 公式ページ（VCC に追加ボタンあり）](https://modular-avatar.nadena.dev/ja) — 手動追加用 URL: `https://vpm.nadena.dev/vpm.json`
 2. **プロジェクトに 3 つのパッケージを入れます。** VCC で新規 Avatars プロジェクト（`Unity 2022.3.22f1`）を作ります。新規・既存ともに、`Manage Project` で **VRChat SDK - Avatars**・**lilToon**・**Modular Avatar（1.18.0 以上必須）** を確認します。未導入のものは `＋` で追加し、既存プロジェクトでは導入済みのものも `Update` で最新版にします。
 3. **Unity で取り込んでアップロードします。** VCC から Unity を開き、`ShibaBipedPS2_v1.1.2.unitypackage` を Project ウィンドウにドラッグ＆ドロップします。すべてにチェックを入れて `Import` を押し、`Assets/ShibaBipedPS2/ShibaBipedPS2_Upload.unity` をダブルクリックします。上部の `VRChat SDK` → `Show Control Panel` からログインし、`Builder` で名前とサムネイルを設定して **Build & Publish** を押します。
 
